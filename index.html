@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد ياسر المحيميد | مبرمج طموح</title>
+    <meta name="description" content="موقع شخصي لمحمد ياسر المحيميد - مبرمج طموح يسعى للتميز في عالم البرمجة">
+    <meta name="keywords" content="محمد المحيميد, برمجة, مطور ويب, HTML, CSS, JavaScript, C++">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1e40af",
+                        secondary: "#3b82f6",
+                        accent: "#f59e0b",
+                        dark: "#1f2937",
+                        light: "#f8fafc"
+                    },
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif']
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-cairo text-gray-800">
+    <!-- Header & Navigation -->
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2 space-x-reverse">
+                    <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-primary font-bold text-xl">م</span>
+                    </div>
+                    <h1 class="text-xl font-bold">محمد المحيميد</h1>
+                </div>
+                
+                <div class="hidden md:flex space-x-6 space-x-reverse">
+                    <a href="#about" class="hover:text-accent transition-colors duration-300">عنّي</a>
+                    <a href="#goals" class="hover:text-accent transition-colors duration-300">طموحاتي</a>
+                    <a href="#skills" class="hover:text-accent transition-colors duration-300">مهاراتي</a>
+                    <a href="#contact" class="hover:text-accent transition-colors duration-300">تواصل معي</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-3">
+                <a href="#about" class="block py-2 hover:text-accent transition-colors duration-300">عنّي</a>
+                <a href="#goals" class="block py-2 hover:text-accent transition-colors duration-300">طموحاتي</a>
+                <a href="#skills" class="block py-2 hover:text-accent transition-colors duration-300">مهاراتي</a>
+                <a href="#contact" class="block py-2 hover:text-accent transition-colors duration-300">تواصل معي</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">مرحباً، أنا <span class="text-accent">محمد ياسر المحيميد</span></h2>
+                    <p class="text-lg md:text-xl mb-6 opacity-90">مبرمج شغوف أطمح لأن أكون رائداً في عالم التكنولوجيا والبرمجة</p>
+                    <p class="text-lg mb-8">هدفي أن أكون مبرمجاً ناجحاً أساهم في تطوير حلول تقنية مبتكرة تخدم المجتمع وتحدث فرقاً إيجابياً في العالم الرقمي</p>
+                    <a href="#contact" class="bg-accent text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition-colors duration-300 inline-block">
+                        تواصل معي
+                    </a>
+                </div>
+                
+                <div class="md:w-2/5">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 mx-auto rounded-full overflow-hidden border-4 border-white shadow-2xl">
+                            <img 
+                                src="images/me .jpg.png"
+                                alt="صورة محمد ياسر المحيميد" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 bg-accent text-white p-4 rounded-lg shadow-lg">
+                            <p class="font-bold">مبرمج طموح</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-primary">من أنا؟</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+                    <h3 class="text-2xl font-semibold mb-4 text-secondary">شغفي بالبرمجة</h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        منذ بداية رحلتي في عالم البرمجة، وأنا أرى فيها لغة العصر الحديث. إنها ليست مجرد أكواد وشاشات، بل هي فن حل المشكلات وبناء المستقبل.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        أؤمن بأن المبرمج الناجح هو من يجمع بين المهارة التقنية والإبداع الفكري، وهذا ما أسعى لتحقيقه يومياً من خلال التعلم المستمر والتطبيق العملي.
+                    </p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-2xl shadow-md card-hover">
+                    <h3 class="text-2xl font-semibold mb-4 text-secondary">رؤيتي للمستقبل</h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        أطمح لأن أكون جزءاً من الثورة التقنية التي تشهدها منطقتنا العربية، وأساهم في بناء جيل من المبرمجين المتميزين القادرين على المنافسة عالمياً.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        أرى في كل سطر برمجي فرصة لصنع تغيير، وفي كل مشروع فرصة لتعلم شيء جديد. البرمجة بالنسبة لي هي بوابة للإبداع والابتكار.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section id="goals" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-primary">طموحاتي وأهدافي</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-primary">
+                    <div class="text-primary text-3xl mb-4">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">التخصص والتعمق</h3>
+                    <p class="text-gray-600">السعي نحو التميز في مجال تطوير الويب والبرمجيات، والوصول إلى مستوى احترافي يسمح لي ببناء حلول تقنية معقدة وفعّالة.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-secondary">
+                    <div class="text-secondary text-3xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">الابتكار والإبداع</h3>
+                    <p class="text-gray-600">تطوير مشاريع مبتكرة تقدم حلولاً حقيقية لمشاكل المجتمع، والمساهمة في بناء تطبيقات ذكية تسهل حياة الناس.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-accent">
+                    <div class="text-accent text-3xl mb-4">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">التعليم والمشاركة</h3>
+                    <p class="text-gray-600">نقل المعرفة للآخرين ومساعدة المبتدئين في بداية رحلتهم البرمجية، لأن نجاح الفرد يصنع نجاح المجتمع.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-gradient-to-r from-primary to-secondary text-white p-8 rounded-2xl">
+                <h3 class="text-2xl font-bold mb-4">كلمة أخيرة</h3>
+                <p class="text-lg leading-relaxed">
+                    "أؤمن بأن طريق النجاح في البرمجة يبدأ بحب التعلم، ويستمر بالمثابرة، ويتوج بالإبداع. أسعى لأن أكون مبرمجاً لا يكتفي بحل المشكلات فحسب، بل يبتكر حلولاً تسبق المشكلات نفسها."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-primary">اللغات والتقنيات التي أتعلمها</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="flex flex-col items-center p-6 bg-light rounded-xl card-hover">
+                    <div class="language-icon bg-red-100 text-red-600 mb-4">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">HTML</h3>
+                    <p class="text-gray-600 text-center">لغة ترميز النصوص التشعبية - أساس بناء صفحات الويب</p>
+                </div>
+                
+                <div class="flex flex-col items-center p-6 bg-light rounded-xl card-hover">
+                    <div class="language-icon bg-blue-100 text-blue-600 mb-4">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">CSS</h3>
+                    <p class="text-gray-600 text-center">لغة تنسيق صفحات الويب - فن تصميم وتجميل الواجهات</p>
+                </div>
+                
+                <div class="flex flex-col items-center p-6 bg-light rounded-xl card-hover">
+                    <div class="language-icon bg-yellow-100 text-yellow-600 mb-4">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">JavaScript</h3>
+                    <p class="text-gray-600 text-center">لغة برمجة الويب التفاعلية - روح المواقع الديناميكية</p>
+                </div>
+                
+                <div class="flex flex-col items-center p-6 bg-light rounded-xl card-hover">
+                    <div class="language-icon bg-purple-100 text-purple-600 mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">C++</h3>
+                    <p class="text-gray-600 text-center">لغة برمجة قوية - أساس البرمجة المنطقية والخوارزميات</p>
+                </div>
+            </div>
+            
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-center mb-8 text-secondary">خطة التعلم المستقبلية</h3>
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-3"></i>
+                            <span>إتقان أساسيات تطوير الويب (HTML, CSS, JavaScript)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-3"></i>
+                            <span>تعلم إطار عمل React.js لبناء واجهات مستخدم تفاعلية</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-500 ml-3"></i>
+                            <span>التعمق في لغة C++ لفهم أساسيات البرمجة المنطقية</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-arrow-right text-primary ml-3"></i>
+                            <span>تعلم Node.js لتطوير تطبيقات الخادم</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-arrow-right text-primary ml-3"></i>
+                            <span>إتقان قواعد البيانات وتصميم الأنظمة</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-primary">تواصل معي</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold mb-6 text-secondary">معلومات التواصل</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="bg-primary text-white p-3 rounded-lg ml-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">واتساب</p>
+                                <p class="text-gray-600">0932948180</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-pink-500 text-white p-3 rounded-lg ml-4">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">انستغرام</p>
+                                <p class="text-gray-600">m_x6ms</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-red-500 text-white p-3 rounded-lg ml-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold">البريد الإلكتروني</p>
+                                <p class="text-gray-600">mohamad2008asdf@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-semibold mb-4">ساعات التواصل المفضلة</h4>
+                        <p class="text-gray-600">أكون متاحاً للرد على استفساراتكم خلال الفترة المسائية من الساعة 6:00 مساءً حتى 10:00 مساءً</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold mb-6 text-secondary">رسالة سريعة</h3>
+                    
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">الاسم</label>
+                            <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">البريد الإلكتروني</label>
+                            <input type="email" id="email" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">الرسالة</label>
+                            <textarea id="message" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-blue-800 transition-colors duration-300">
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                    
+                    <div id="form-message" class="mt-4 hidden p-3 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">محمد ياسر المحيميد</h3>
+                    <p class="text-gray-300">مبرمج طموح يسعى للتميز والإبداع</p>
+                </div>
+                
+                <div class="flex space-x-4 space-x-reverse">
+                    <a href="https://wa.me/0932948180" class="bg-green-500 text-white p-3 rounded-full hover:bg-green-600 transition-colors duration-300">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://instagram.com/m_x6ms" class="bg-pink-500 text-white p-3 rounded-full hover:bg-pink-600 transition-colors duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:mohamad2008asdf@gmail.com" class="bg-red-500 text-white p-3 rounded-full hover:bg-red-600 transition-colors duration-300">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+                <p>© 2023 جميع الحقوق محفوظة | صمم بكل ❤️ من قبل محمد المحيميد</p>
+                <p class="mt-2">هذا الموقع تم تطويره باستخدام HTML, CSS, JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
